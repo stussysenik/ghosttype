@@ -126,7 +126,7 @@ typeset -g  __apple_suggestion_expansion=""
 __apple_dismiss_suggestion() {
   if (( __apple_suggestion_active )); then
     POSTDISPLAY=""
-    region_highlight=("${(@)region_highlight:#*postdisplay*}")
+    region_highlight=("${(@)region_highlight:#P0*}")
     __apple_suggestion_active=0
     __apple_suggestion_word=""
     __apple_suggestion_expansion=""
