@@ -1,4 +1,4 @@
-# copy-paste
+# ghosttype
 
 Bring your macOS text replacements into the terminal — with ghost-text preview.
 
@@ -46,7 +46,7 @@ There's no way to accidentally expand a shortcut — you always have to explicit
 
 ```bash
 # 1. Download the script
-curl -fsSL https://raw.githubusercontent.com/stussysenik/copy-paste/main/apple-text-sync \
+curl -fsSL https://raw.githubusercontent.com/stussysenik/ghosttype/main/apple-text-sync \
   -o ~/.local/bin/apple-text-sync
 
 # 2. Make it executable

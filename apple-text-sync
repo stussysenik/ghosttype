@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # apple-text-sync — Bridge macOS text replacements into zsh/Ghostty/tmux
-# https://github.com/stussysenik/copy-paste
+# https://github.com/stussysenik/ghosttype
 #
 # Reads NSUserDictionaryReplacementItems from macOS global defaults,
 # extracts enabled replacements, and generates a ZLE widget plugin
